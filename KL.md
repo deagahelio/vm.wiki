@@ -2,7 +2,50 @@
 
 KL is a low-level programming language, designed to be (relatively) easy to parse and compile.
 
-__TOC__
+# Table of Contents
+
+- [KL Language Reference](#kl-language-reference)
+  - [Syntax](#syntax)
+  - [Data Types](#data-types)
+    - [Type Checking](#type-checking)
+    - [Casting](#casting)
+  - [Functions](#functions)
+    - [Top-level Declarations](#top-level-declarations)
+      - [`import`](#import)
+      - [`import-defs`](#import-defs)
+      - [`fn`](#fn)
+      - [`struct`](#struct)
+      - [`static`](#static)
+    - [Declarations](#declarations)
+      - [`while`](#while)
+      - [`cond`](#cond)
+      - [`switch`](#switch)
+      - [`local`](#local)
+      - [`return`](#return)
+      - [`set-8`, `set-16`, `set-32`](#set-8-set-16-set-32)
+      - [`set-var`](#set-var)
+      - [`set`](#set)
+    - [Built-in Functions](#built-in-functions)
+      - [`+`, `-`, `*`, `/`, `%`, `<`, `>`, `<=`, `>=`, `==`, `!=`, `&`, `|`, `<<`, `>>`](#---------------)
+      - [`get-8`, `get-16`, `get-32`](#get-8-get-16-get-32)
+      - [`get`](#get)
+      - [`size`](#size)
+      - [`cast`](#cast)
+      - [`addr`](#addr)
+      - [`bool`](#bool)
+      - [`true`, `false`](#true-false)
+      - [`elem-8`, `elem-16`, `elem-32`](#elem-8-elem-16-elem-32)
+      - [`elem-var`](#elem-var)
+      - [`len-var`](#len-var)
+      - [`asm`](#asm)
+      - [`data`](#data)
+    - [Directives](#directives)
+      - [`@private`](#private)
+      - [`@namespace`](#namespace)
+      - [`@using`](#using)
+    - [Macros](#macros)
+      - [`zero`](#zero)
+      - [`str`](#str)
 
 ## Syntax
 
