@@ -98,7 +98,7 @@ Name|Definition|Example
 `top-level decl`|Top-level declaration|`(fn void foo (uint32 bar) (return bar))`
 `decl`|Declaration|`(local uint16 x 5)`
 `expr`|Expression|`(+ foo bar)`
-`int`|Any integer type|`uint32`
+`int`|Any integer value|`123456`
 `struct`|Any struct type|`(struct foo (uint32 bar)) ... foo`
 `string`|List of `uint8`|`(104 101 108 108 111)`
 `type`|Any primitive type|`uint8`
