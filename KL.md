@@ -2,6 +2,8 @@
 
 KL is a low-level programming language, designed to be (relatively) easy to parse and compile.
 
+This document is a WIP.
+
 # Table of Contents
 
 - [KL Language Reference](#kl-language-reference)
